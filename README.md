@@ -1,0 +1,1 @@
+# AI-do-oceny-Polityki-i-jej-nauki-do-opisu-Polityki-i-nauki-nie-po-chinisku
